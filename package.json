@@ -1,0 +1,16 @@
+{
+  "name": "clipsmith",
+  "version": "0.1.0",
+  "description": "Turn a long video into short clips on your own computer: local transcription, highlight picking, 9:16 reframing, word-by-word captions and silence removal.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": { "clipsmith": "bin/clipsmith.js" },
+  "files": ["src", "bin", "SKILL.md"],
+  "dependencies": { "sherpa-onnx-node": "1.13.8" },
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "keywords": ["video-clipping", "shorts", "reels", "captions", "subtitles", "transcription", "ffmpeg", "offline", "agent-skill"],
+  "author": "CONECTAMANNY",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/CONECTAMANNY/clipsmith.git" }
+}
